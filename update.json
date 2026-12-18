@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261218-5",
-  "versionCode": 22,
-  "fileName": "GeeDial-20261218-5.apk",
-  "size": 6796231,
-  "sha256": "0a500007d0958106d590f5b9e7c7d30174413a072204d1818c850115ac2102c5",
-  "note": "修复部分车机读取 APK 签名失败，导致会员中心、获取授权码、导入 ZIP 和在线更新异常的问题。\n新增「歌词系列」VIP 表盘支持。导入已签发的表盘包后，可设置旋转黑胶、歌曲封面、字体、背景、歌词动效和延迟。\n如旧版提示签名校验失败，请下载本版 APK 直接覆盖安装，保留原有数据。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-5/GeeDial-20261218-5.apk"
+  "version": "1.0.0-20261218-6",
+  "versionCode": 23,
+  "fileName": "GeeDial-20261218-6.apk",
+  "size": 6796219,
+  "sha256": "9c242b34fd348ccf0111d62c16c00121a829e01392e7bfa9efda6726e771c654",
+  "note": "支持「歌词系列」1.1 的五款 VIP 表盘。请先更新应用，再导入单独签发的表盘包。已安装的日落黑胶可继续使用。\n优化歌词换句动效，支持逐句扫色、平滑上移、渐隐渐显和直接切换。黑胶跟随播放旋转，暂停时停转。\n修复等待歌词时画面留空的问题，仪表和编辑页会显示「等一段旋律。」。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-6/GeeDial-20261218-6.apk"
 }
