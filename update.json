@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261218-14",
-  "versionCode": 31,
-  "fileName": "GeeDial-20261218-14.apk",
-  "size": 8606489,
-  "sha256": "85c2a012fa58d57d35726ade31fbdba7be7f2288ad4734ae15bf8ac7d019c36b",
-  "note": "新增「设置 → 软件更新 → 银河 OS 安装兼容」，与「实验室 → 禁用应用商店」共用开关。首次进入这两个页面之一时，匹配的银河 OS 车机默认开启，其他设备保持原状。关闭开关可恢复 GEE 表盘禁用前的商店状态。\n启动和安装更新时不检查商店状态，开关关闭也可安装更新。请停车后再更新，保留应用数据。\n应用运行时会在本地滚动保存车机允许读取的全部 Logcat 和崩溃栈，最多 32 MB。原始日志未脱敏，可能含个人信息，不会自动上传，请仅与可信人员分享。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-14/GeeDial-20261218-14.apk"
+  "version": "1.0.0-20261218-15",
+  "versionCode": 32,
+  "fileName": "GeeDial-20261218-15.apk",
+  "size": 8606487,
+  "sha256": "6c252024869e26867aefb7398452c86ba4ca8462cae2dbc166d854baefba979b",
+  "note": "优化非导航时的飞屏恢复。LBS 保护生效且仪表同步正常时，若「等待导航」卡片被清除，表盘会先复核原车导航状态，再尝试单独补发卡片。恢复后再次被清除也能触发。收到原车引导或手动停止表盘后会取消补发。「仅导航时飞屏」模式保持原有逻辑。\n导出日志后可在 00-projection.txt 中查看「等待卡恢复」记录。请停车后更新，并保留应用数据。\n应用运行时会在本地滚动保存车机允许读取的全部 Logcat 和崩溃栈，最多 32 MB。原始日志未脱敏，可能含个人信息，不会自动上传，请仅与可信人员分享。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-15/GeeDial-20261218-15.apk"
 }
