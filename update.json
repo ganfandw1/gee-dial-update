@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261218-15",
-  "versionCode": 32,
-  "fileName": "GeeDial-20261218-15.apk",
-  "size": 8606487,
-  "sha256": "6c252024869e26867aefb7398452c86ba4ca8462cae2dbc166d854baefba979b",
-  "note": "优化非导航时的飞屏恢复。LBS 保护生效且仪表同步正常时，若「等待导航」卡片被清除，表盘会先复核原车导航状态，再尝试单独补发卡片。恢复后再次被清除也能触发。收到原车引导或手动停止表盘后会取消补发。「仅导航时飞屏」模式保持原有逻辑。\n导出日志后可在 00-projection.txt 中查看「等待卡恢复」记录。请停车后更新，并保留应用数据。\n应用运行时会在本地滚动保存车机允许读取的全部 Logcat 和崩溃栈，最多 32 MB。原始日志未脱敏，可能含个人信息，不会自动上传，请仅与可信人员分享。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-15/GeeDial-20261218-15.apk"
+  "version": "1.0.0-20261218-16",
+  "versionCode": 33,
+  "fileName": "GeeDial-20261218-16.apk",
+  "size": 8606503,
+  "sha256": "6501cc9f14480dff56754cefe0ca6edbfb8048dcee2816bbadaa075e6dfeb719",
+  "note": "弧形表盘补回「显示左侧转速」和「显示右侧时速」两个独立开关。选中弧形表盘，点「编辑 → 数字读数」，调整后点「应用」保存。三个弧形主题共用设置，默认均开启。关闭后隐藏对应的数字和单位，保留动态弧线与刻度。\n保留 15 版的等待导航卡自动恢复功能。请停车后更新，并保留应用数据。\n应用运行时会在本地滚动保存车机允许读取的全部 Logcat 和崩溃栈，最多 32 MB。原始日志未脱敏，可能含个人信息，不会自动上传，请仅与可信人员分享。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-16/GeeDial-20261218-16.apk"
 }
