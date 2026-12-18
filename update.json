@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261218-18",
-  "versionCode": 34,
-  "fileName": "GeeDial-20261218-18.apk",
-  "size": 8606502,
-  "sha256": "48784fe53f9af45abd2db3dc05f2ccd71653361e49478836eb30dffdb7d95dbb",
-  "note": "修复冷启动后飞屏不自动建立的问题：当系统尚未发布导航/同步状态时，不再按固定固件判断默认值，而是先连接 DIM 核对投屏状态，未在投屏则自动发送等待导航卡并切换显示。\n请停车后更新，并保留应用数据。\n应用运行时会在本地滚动保存车机允许读取的全部 Logcat 和崩溃栈，最多 32 MB。原始日志未脱敏，可能含个人信息，不会自动上传，请仅与可信人员分享。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-18/GeeDial-20261218-18.apk"
+  "version": "1.0.0-20261218-21",
+  "versionCode": 37,
+  "fileName": "GeeDial-20261218-21.apk",
+  "size": 8622880,
+  "sha256": "246a8c87cb232f8cf707be01157e5f9eae2db3569d664a7d710d6f6414d8c572",
+  "note": "1. 优化飞屏稳定性，减少等待卡反复恢复和仪表来回切换，原车导航时优先显示真实引导。\n2. 表盘和地图独立显示，未安装高德时，支持飞屏的车机仍可单独显示表盘。\n3. 仪表地图白底或只显示图标时，可停车后在「设置 → 原车飞屏」点击「刷新地图」。匹配的高德车机版 7.5.x 和 8.1.0.600185 可请求重绘。\n4. 补充仪表地图绘制和飞屏状态日志，便于排查白屏和收屏问题。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-21/GeeDial-20261218-21.apk"
 }
