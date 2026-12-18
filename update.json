@@ -1,0 +1,10 @@
+{
+  "packageName": "com.ganfandw.xingruidial",
+  "version": "1.0.0-20261218-5",
+  "versionCode": 22,
+  "fileName": "GeeDial-20261218-5.apk",
+  "size": 6796231,
+  "sha256": "0a500007d0958106d590f5b9e7c7d30174413a072204d1818c850115ac2102c5",
+  "note": "修复部分车机读取 APK 签名失败，导致会员中心、获取授权码、导入 ZIP 和在线更新异常的问题。\n新增「歌词系列」VIP 表盘支持。导入已签发的表盘包后，可设置旋转黑胶、歌曲封面、字体、背景、歌词动效和延迟。\n如旧版提示签名校验失败，请下载本版 APK 直接覆盖安装，保留原有数据。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-5/GeeDial-20261218-5.apk"
+}
