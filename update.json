@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261218-6",
-  "versionCode": 23,
-  "fileName": "GeeDial-20261218-6.apk",
-  "size": 6796219,
-  "sha256": "9c242b34fd348ccf0111d62c16c00121a829e01392e7bfa9efda6726e771c654",
-  "note": "支持「歌词系列」1.1 的五款 VIP 表盘。请先更新应用，再导入单独签发的表盘包。已安装的日落黑胶可继续使用。\n优化歌词换句动效，支持逐句扫色、平滑上移、渐隐渐显和直接切换。黑胶跟随播放旋转，暂停时停转。\n修复等待歌词时画面留空的问题，仪表和编辑页会显示「等一段旋律。」。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-6/GeeDial-20261218-6.apk"
+  "version": "1.0.0-20261218-10",
+  "versionCode": 27,
+  "fileName": "GeeDial-20261218-10.apk",
+  "size": 8574393,
+  "sha256": "bf254dfdbe9703f92a691e8271894c109756bc6b098511ec4339fec9e169d1cf",
+  "note": "新增「设置 → 原车飞屏 → 仅导航时飞屏」，默认关闭。开启后，表盘随原车路线导航显示，结束导航后自动收回，等待下次导航。\n优化原车导航结束后的飞屏恢复。关闭「仅导航时飞屏」时，表盘会在导航结束后重新请求「等待导航」卡和飞屏。\n改进「停止并还原」后重新开启及手动请求飞屏的连接处理，优化歌词表盘的专辑封面获取。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-10/GeeDial-20261218-10.apk"
 }
