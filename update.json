@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261218-11",
-  "versionCode": 28,
-  "fileName": "GeeDial-20261218-11.apk",
-  "size": 8590814,
-  "sha256": "cd1c7705a3809a32321ac83fea03d1f4a5d21b1a67d7bb8d46e06afb0e333b58",
-  "note": "应用运行时会自动记录车机允许读取的全部 Logcat 和崩溃栈。日志原文未脱敏，可能包含其他应用和个人信息。日志仅在车机本地滚动保存，不会自动上传。请只与可信人员分享。\n新增带时间戳的飞屏诊断，记录同步、导航、TBT、窗口和电源状态变化，并在有调用方信息时记录清屏请求来源与处理结果。\n日志共用 32 MB 空间，重启保留已写入的记录。可在「设置 → 日志诊断」导出 ZIP 或扫码下载。排查飞屏消失时请先查看 00-projection.txt。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-11/GeeDial-20261218-11.apk"
+  "version": "1.0.0-20261218-13",
+  "versionCode": 30,
+  "fileName": "GeeDial-20261218-13.apk",
+  "size": 8590116,
+  "sha256": "70f5ca37ec676235dd87a1e9e9bda3a3f5e3aa56380ec0b2ffe60b8a15a43861",
+  "note": "优化车机在线更新。与 20261218-12 功能一致，安装新版后，后续下载的 APK 将保留在车机 Download 文件夹，应用内安装会再次校验并交给系统安装。\n请停车后更新。若旧版提示「解析包时出现问题」，可从发布页下载 APK，手动覆盖安装，请勿卸载或清除应用数据。\n应用运行时会在本地滚动保存车机允许读取的全部 Logcat 和崩溃栈，最多 32 MB。原始日志未脱敏，可能含个人信息，不会自动上传，请仅与可信人员分享。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-13/GeeDial-20261218-13.apk"
 }
