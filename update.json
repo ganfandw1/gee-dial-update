@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-1",
-  "versionCode": 38,
-  "fileName": "GeeDial-20261219-1.apk",
-  "size": 8639329,
-  "sha256": "d908c88034e488345f73bc5880870f2c347fc20bd37fbfec04fc76d16c66e907",
-  "note": "1. 恢复内置表盘的组件编辑，弧形、圆形和 EVA 可选原车地图、车模、动漫图片或自定义图片。动漫款可替换角色图片，支持拖动和缩放裁剪。\n2. 修正部分 23 款星瑞车模主驾门一直显示开启的问题。\n3. 优化连续退出路线导航后巡航地图的恢复。按本机地图配置和副屏回执判断，保留正常显示的地图。\n4. 优化开机自启动，仪表屏就绪后更快显示表盘。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-1/GeeDial-20261219-1.apk"
+  "version": "1.0.0-20261219-2",
+  "versionCode": 39,
+  "fileName": "GeeDial-20261219-2.apk",
+  "size": 8655845,
+  "sha256": "acceddb73c589ac1e9b548c117d74585cefe5f1a11f7d031b238fcbe864f4532",
+  "note": "1. 新增安卓媒体会话和音乐通知支持。第三方播放器未接入原车多媒体时，表盘也能读取播放器提供的歌名、歌手、专辑、封面和歌词。\n2. 优化切歌、暂停和恢复播放时的显示。选用「在线歌词」后，也可根据第三方播放器提供的曲目信息查词。\n3. 仅通过通知提供音乐信息的播放器，请停车后进入「设置 → 歌词设置 → 安卓音乐通知 → 去授权」，在系统中允许「GEE表盘」访问通知。可显示的内容和进度精度取决于播放器。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-2/GeeDial-20261219-2.apk"
 }
