@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-6",
-  "versionCode": 43,
-  "fileName": "GeeDial-20261219-6.apk",
-  "size": 8707437,
-  "sha256": "49a9e21be22ff1b2f0715af3edc96d107030137ab9a7a73eac8db9bb373b961e",
-  "note": "1. 实验室新增扫码双向传输。手机可多选上传或下载，多个文件合并为 ZIP，车机可限定分享范围。\n2. 修复内置表盘自定义图片无法重复更换的问题。更换图片、视频壁纸和歌词字体时可选内置或系统文件选择器。\n3. 首次选用歌词表盘时可按需开启安卓音乐通知。支持的车机可在歌词设置中直接授权或关闭。\n4. 改进更新检查和下载重试，增加断点续传和安装校验。应用内安装失败时可尝试系统安装。\n5. 覆盖更新后返回应用会提示重启车机。请停车挂入 P 挡后再选择立即重启，也可选择稍后重启。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-6/GeeDial-20261219-6.apk"
+  "version": "1.0.0-20261219-7",
+  "versionCode": 44,
+  "fileName": "GeeDial-20261219-7.apk",
+  "size": 8707568,
+  "sha256": "ac75c242237e1da1aebd9289b9a6ca484f5454dd58b8eaafaacb7daccd5ba998",
+  "note": "1. 在「设置 → 原车飞屏 → 模拟 TBT 等待文字」中，可自定义仪表上的「等待导航」。留空保存或点「恢复默认」即可还原。\n2. 输入时实时计数，最多 31 格。普通汉字和字母各占 1 格，部分表情占 2 格或更多。\n3. 仅在确认显示模拟等待卡时刷新文字。原车导航期间保留真实引导，导航结束后恢复自定义文字。开启「仅导航时飞屏」时不显示等待文字。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-7/GeeDial-20261219-7.apk"
 }
