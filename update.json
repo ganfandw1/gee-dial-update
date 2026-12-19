@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261218-21",
-  "versionCode": 37,
-  "fileName": "GeeDial-20261218-21.apk",
-  "size": 8622880,
-  "sha256": "246a8c87cb232f8cf707be01157e5f9eae2db3569d664a7d710d6f6414d8c572",
-  "note": "1. 优化飞屏稳定性，减少等待卡反复恢复和仪表来回切换，原车导航时优先显示真实引导。\n2. 表盘和地图独立显示，未安装高德时，支持飞屏的车机仍可单独显示表盘。\n3. 仪表地图白底或只显示图标时，可停车后在「设置 → 原车飞屏」点击「刷新地图」。匹配的高德车机版 7.5.x 和 8.1.0.600185 可请求重绘。\n4. 补充仪表地图绘制和飞屏状态日志，便于排查白屏和收屏问题。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261218-21/GeeDial-20261218-21.apk"
+  "version": "1.0.0-20261219-1",
+  "versionCode": 38,
+  "fileName": "GeeDial-20261219-1.apk",
+  "size": 8639329,
+  "sha256": "d908c88034e488345f73bc5880870f2c347fc20bd37fbfec04fc76d16c66e907",
+  "note": "1. 恢复内置表盘的组件编辑，弧形、圆形和 EVA 可选原车地图、车模、动漫图片或自定义图片。动漫款可替换角色图片，支持拖动和缩放裁剪。\n2. 修正部分 23 款星瑞车模主驾门一直显示开启的问题。\n3. 优化连续退出路线导航后巡航地图的恢复。按本机地图配置和副屏回执判断，保留正常显示的地图。\n4. 优化开机自启动，仪表屏就绪后更快显示表盘。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-1/GeeDial-20261219-1.apk"
 }
