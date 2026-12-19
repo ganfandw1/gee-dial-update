@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-8",
-  "versionCode": 45,
-  "fileName": "GeeDial-20261219-8.apk",
-  "size": 8707564,
-  "sha256": "61849ee8a5a7fed5209fa9fbda1908de221ca17b2377a94cc4385904e1af566a",
-  "note": "1. 免按 OK 飞屏改为按车机实际接口和仪表窗口判断，取消对 1388 固件和固定屏幕名称的依赖。\n2. 首次开启、手动请求、连接恢复和导航结束后的飞屏统一检查原车状态。没有扩展状态接口的车机仍使用原车标准切屏请求，保留原车导航优先和方向盘 OK 操作。\n3. 飞屏日志新增接口检查结果，便于排查未切屏原因。覆盖安装后如提示飞屏组件冲突，请停车后完整重启车机。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-8/GeeDial-20261219-8.apk"
+  "version": "1.0.0-20261219-9",
+  "versionCode": 46,
+  "fileName": "GeeDial-20261219-9.apk",
+  "size": 8740326,
+  "sha256": "605002c688fc401b7edad969ba7608dd3f401709d2453f18de3572eaa7dde1ee",
+  "note": "1. 导出日志新增车辆诊断数据，便于适配新车型仪表：vehicle-state.jsonl 记录 VHAL 读取时序、表盘解码值、导出时全部属性快照与传感器值；vehicle-frames.txt 记录 MCU 原始报文（SerialControl、VehicleEmulator、MCULog、CAN 解析及周期 dmesg 内核 MCU 帧）；dmesg.txt 记录导出时内核日志。00-summary.txt 同步说明。日志保持只读采集，原始日志未脱敏。\n2. 针对不发布系统导航状态属性的固件，等待卡被 LBS 收屏清理后按清理时间做一次复核，必要时补发等待卡或重新请求仪表同步；不循环重试，日志新增「等待卡恢复」线索。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-9/GeeDial-20261219-9.apk"
 }
