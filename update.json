@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-9",
-  "versionCode": 46,
-  "fileName": "GeeDial-20261219-9.apk",
-  "size": 8740326,
-  "sha256": "605002c688fc401b7edad969ba7608dd3f401709d2453f18de3572eaa7dde1ee",
-  "note": "1. 导出日志新增车辆诊断数据，便于适配新车型仪表：vehicle-state.jsonl 记录 VHAL 读取时序、表盘解码值、导出时全部属性快照与传感器值；vehicle-frames.txt 记录 MCU 原始报文（SerialControl、VehicleEmulator、MCULog、CAN 解析及周期 dmesg 内核 MCU 帧）；dmesg.txt 记录导出时内核日志。00-summary.txt 同步说明。日志保持只读采集，原始日志未脱敏。\n2. 针对不发布系统导航状态属性的固件，等待卡被 LBS 收屏清理后按清理时间做一次复核，必要时补发等待卡或重新请求仪表同步；不循环重试，日志新增「等待卡恢复」线索。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-9/GeeDial-20261219-9.apk"
+  "version": "1.0.0-20261219-11",
+  "versionCode": 48,
+  "fileName": "GeeDial-20261219-11.apk",
+  "size": 8741927,
+  "sha256": "80313b8d92c18b34ddba418383f19398789cbd3192273786e8b3cb64e0887292",
+  "note": "1. 新增领克06车型模板（BX11/IHU514G）：按仪表直读接上车速、转速、冷却液温度、挡位、总里程、续航里程、剩余油量、刹车踏板、左右转向灯、远近光灯等信号，并支持单字节无帧水温属性。\n2. 飞屏取消 LBS 版本号与混淆类名硬编码校验：通过接口身份校验的原车电源/CarService 服务即可启用拦截，切源服务字段布局变化时按类型自动探测，无法识别则回退原车标准切源流程，不再因版本不匹配直接禁用。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-11/GeeDial-20261219-11.apk"
 }
