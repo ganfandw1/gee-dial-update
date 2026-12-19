@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-4",
-  "versionCode": 41,
-  "fileName": "GeeDial-20261219-4.apk",
-  "size": 8672246,
-  "sha256": "97cb8ab9f1bc2bdc6c1e287ddb4d1f7d8780348a0bf246dbb586b5c27ff25aa1",
-  "note": "1.「设置 → 原车飞屏」新增「自动拉起高德」开关，默认开启。\n2. 关闭后，表盘不再向高德发送副屏查询和绘制请求。已运行的高德可继续使用，「刷新地图」仅重新定位已有的仪表地图窗口。\n3. 关闭期间，地图设置只保存或还原配置文件，不会重启高德。此开关不影响 GEE 表盘自身的开机自启动。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-4/GeeDial-20261219-4.apk"
+  "version": "1.0.0-20261219-5",
+  "versionCode": 42,
+  "fileName": "GeeDial-20261219-5.apk",
+  "size": 8672241,
+  "sha256": "0e182d148914ac123044b84c8f16aba5620a76eeae7dd4c079f9d54310cf12bb",
+  "note": "1. 改善部分车机启动后或使用中飞屏失效、停止再开仍无法显示的问题。仪表电源接口长时间未连接时，自动尝试重连。\n2. 连接恢复后重新核对仪表窗口和原车导航状态，避免正常换表盘时反复切屏。\n3. 飞屏日志新增仪表电源连接、回调和原车开屏指令记录。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-5/GeeDial-20261219-5.apk"
 }
