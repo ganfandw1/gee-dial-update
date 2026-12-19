@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-2",
-  "versionCode": 39,
-  "fileName": "GeeDial-20261219-2.apk",
-  "size": 8655845,
-  "sha256": "acceddb73c589ac1e9b548c117d74585cefe5f1a11f7d031b238fcbe864f4532",
-  "note": "1. 新增安卓媒体会话和音乐通知支持。第三方播放器未接入原车多媒体时，表盘也能读取播放器提供的歌名、歌手、专辑、封面和歌词。\n2. 优化切歌、暂停和恢复播放时的显示。选用「在线歌词」后，也可根据第三方播放器提供的曲目信息查词。\n3. 仅通过通知提供音乐信息的播放器，请停车后进入「设置 → 歌词设置 → 安卓音乐通知 → 去授权」，在系统中允许「GEE表盘」访问通知。可显示的内容和进度精度取决于播放器。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-2/GeeDial-20261219-2.apk"
+  "version": "1.0.0-20261219-3",
+  "versionCode": 40,
+  "fileName": "GeeDial-20261219-3.apk",
+  "size": 8672235,
+  "sha256": "1957f8b670cb03c292dc92a33131bd578368e3cd922b6b36313e9bb9b011392d",
+  "note": "1.「设置 → 原车飞屏」新增「导航时全屏地图」，默认关闭。原车路线导航时，地图就绪后全屏显示，结束导航自动恢复表盘。开启此选项会关闭「仅导航时飞屏」。\n2. 带地图的表盘可在「编辑 → 地图画面」单独选择完整、铺满、放大或原尺寸，支持 10% 至 200% 缩放和水平、垂直偏移。请停车调整，点「应用」保存。\n3. 不同款式及弧形表盘的不同开口分别记忆地图设置，未调整的款式沿用已有配置。全屏导航保留原车地图的位置和大小。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-3/GeeDial-20261219-3.apk"
 }
