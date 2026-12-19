@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-11",
-  "versionCode": 48,
-  "fileName": "GeeDial-20261219-11.apk",
-  "size": 8741927,
-  "sha256": "80313b8d92c18b34ddba418383f19398789cbd3192273786e8b3cb64e0887292",
-  "note": "1. 新增领克06车型模板（BX11/IHU514G）：按仪表直读接上车速、转速、冷却液温度、挡位、总里程、续航里程、剩余油量、刹车踏板、左右转向灯、远近光灯等信号，并支持单字节无帧水温属性。\n2. 飞屏取消 LBS 版本号与混淆类名硬编码校验：通过接口身份校验的原车电源/CarService 服务即可启用拦截，切源服务字段布局变化时按类型自动探测，无法识别则回退原车标准切源流程，不再因版本不匹配直接禁用。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-11/GeeDial-20261219-11.apk"
+  "version": "1.0.0-20261219-12",
+  "versionCode": 49,
+  "fileName": "GeeDial-20261219-12.apk",
+  "size": 8741916,
+  "sha256": "eac1cce19a5e3c49bf208a8f5a498f4a1735daa26e658ce70bf096611ce5ab09",
+  "note": "解决一些bug",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-12/GeeDial-20261219-12.apk"
 }
