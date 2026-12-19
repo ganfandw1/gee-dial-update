@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261219-7",
-  "versionCode": 44,
-  "fileName": "GeeDial-20261219-7.apk",
-  "size": 8707568,
-  "sha256": "ac75c242237e1da1aebd9289b9a6ca484f5454dd58b8eaafaacb7daccd5ba998",
-  "note": "1. 在「设置 → 原车飞屏 → 模拟 TBT 等待文字」中，可自定义仪表上的「等待导航」。留空保存或点「恢复默认」即可还原。\n2. 输入时实时计数，最多 31 格。普通汉字和字母各占 1 格，部分表情占 2 格或更多。\n3. 仅在确认显示模拟等待卡时刷新文字。原车导航期间保留真实引导，导航结束后恢复自定义文字。开启「仅导航时飞屏」时不显示等待文字。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-7/GeeDial-20261219-7.apk"
+  "version": "1.0.0-20261219-8",
+  "versionCode": 45,
+  "fileName": "GeeDial-20261219-8.apk",
+  "size": 8707564,
+  "sha256": "61849ee8a5a7fed5209fa9fbda1908de221ca17b2377a94cc4385904e1af566a",
+  "note": "1. 免按 OK 飞屏改为按车机实际接口和仪表窗口判断，取消对 1388 固件和固定屏幕名称的依赖。\n2. 首次开启、手动请求、连接恢复和导航结束后的飞屏统一检查原车状态。没有扩展状态接口的车机仍使用原车标准切屏请求，保留原车导航优先和方向盘 OK 操作。\n3. 飞屏日志新增接口检查结果，便于排查未切屏原因。覆盖安装后如提示飞屏组件冲突，请停车后完整重启车机。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261219-8/GeeDial-20261219-8.apk"
 }
