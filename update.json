@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261220-7",
-  "versionCode": 56,
-  "fileName": "GeeDial-20261220-7.apk",
-  "size": 8791082,
-  "sha256": "bf79fc251a28b658dc5eed00bbe6432f582cb702ab8cd06404e92bb69548ea7d",
-  "note": "解决一些已知bug",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261220-7/GeeDial-20261220-7.apk"
+  "version": "1.0.0-20261220-8",
+  "versionCode": 57,
+  "fileName": "GeeDial-20261220-8.apk",
+  "size": 8807464,
+  "sha256": "a8cd055e61a2bc5dc9fc4c42a9210463332f691e112c4b17b1434d9da4152959",
+  "note": "优化歌词表盘切歌过渡，新增逐字跳动、放大和流光效果，支持自定义流光颜色。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261220-8/GeeDial-20261220-8.apk"
 }
