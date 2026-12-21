@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261221-8",
-  "versionCode": 72,
-  "fileName": "GeeDial-20261221-8.apk",
-  "size": 8889435,
-  "sha256": "48c54063efaeb75cd1c087dadda6aa89d7deb5dcd75c416fbd9e6a6c3420244e",
-  "note": "修复魔改车机打开应用商店无法打开应用列表",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261221-8/GeeDial-20261221-8.apk"
+  "version": "1.0.0-20261221-10",
+  "versionCode": 74,
+  "fileName": "GeeDial-20261221-10.apk",
+  "size": 8889444,
+  "sha256": "2fe95e32651edea0b3a48dc28a676fbbc995882b24801169769f3c767e43cfd5",
+  "note": "优化仪表盘车速和转速刷新速度，所有车型优先使用原车表显车速",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261221-10/GeeDial-20261221-10.apk"
 }
