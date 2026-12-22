@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261222-2",
-  "versionCode": 76,
-  "fileName": "GeeDial-20261222-2.apk",
-  "size": 8905829,
-  "sha256": "960b85be0115521f30ebc4228855be06fa993747c7ed381ce27c4229913cd485",
-  "note": "修复表盘视频背景可能停在首帧、不播放的问题。确认挂入 P 挡且车速为零后，编辑预览和仪表会静音循环播放。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-2/GeeDial-20261222-2.apk"
+  "version": "1.0.0-20261222-3",
+  "versionCode": 77,
+  "fileName": "GeeDial-20261222-3.apk",
+  "size": 8905825,
+  "sha256": "80bcbf01b00865d5179875b77b3f1f79d1d91b5abf7c5a6aa542342513a69f93",
+  "note": "表盘视频背景支持行驶中静音循环播放。选择视频后会提示驾驶安全风险，确认开启并应用后生效。已设置的视频可在编辑页开启或关闭行驶播放。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-3/GeeDial-20261222-3.apk"
 }
