@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261222-9",
-  "versionCode": 83,
-  "fileName": "GeeDial-20261222-9.apk",
-  "size": 8954978,
-  "sha256": "7a4f8ccb46984b3b6aa7033aa5879cbd70e5d36b7dbb064a90b561784e6f0bf4",
-  "note": "1. 修复部分车机关掉「仅导航时飞屏」后，仍需要开启导航才能显示表盘的问题。原车清屏或因导航未启动拒绝切源时，核对仪表状态并恢复等待卡。真实导航优先。\n2. 新增与 CarPlay 共用的仪表清屏保护。两款应用都已安装时，请将 CarPlay 一并更新到 20261222-8 或更高版本，停车后完整重启车机。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-9/GeeDial-20261222-9.apk"
+  "version": "1.0.0-20261222-11",
+  "versionCode": 85,
+  "fileName": "GeeDial-20261222-11.apk",
+  "size": 8954984,
+  "sha256": "ae061dacf3e23dcf8d6cef55b0c2c880dab396f8f8d0a21c0877f97ce357a0b6",
+  "note": "修复部分车机行驶中原车空导航帧打断仪表等待卡、导致画面闪烁的问题，兼顾 GEE 独立飞屏和 CarPlay 接管。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-11/GeeDial-20261222-11.apk"
 }
