@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261221-10",
-  "versionCode": 74,
-  "fileName": "GeeDial-20261221-10.apk",
-  "size": 8889444,
-  "sha256": "2fe95e32651edea0b3a48dc28a676fbbc995882b24801169769f3c767e43cfd5",
-  "note": "优化仪表盘车速和转速刷新速度，所有车型优先使用原车表显车速",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261221-10/GeeDial-20261221-10.apk"
+  "version": "1.0.0-20261222-1",
+  "versionCode": 75,
+  "fileName": "GeeDial-20261222-1.apk",
+  "size": 8905825,
+  "sha256": "0fb4c5d47b297b40e7a3a9320a93b0a88e6f91f426af0dfc167f1bb92c2608a5",
+  "note": "优化飞屏稳定性，修复车辆服务重启后仪表盘车况数据无法自动恢复的问题",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-1/GeeDial-20261222-1.apk"
 }
