@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261222-5",
-  "versionCode": 79,
-  "fileName": "GeeDial-20261222-5.apk",
-  "size": 8938587,
-  "sha256": "d796acc980166bbda2a7aa1e66d97772b0ab4cca8df58a48f6184db24d201bd9",
-  "note": "新增驾驶模式联动。VIP 用户可为运动、智能、舒适和经济模式分别指定表盘，或在「驾驶模式」表盘内选择跟随车辆。支持独立设置左、中、右组件、内圈图片和整屏壁纸，歌词与进度条光效随主题切换。歌词延迟支持 10 毫秒步进调节。驾驶模式和车辆参数以车机实际提供的数据为准，会员表盘包需另行导入。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-5/GeeDial-20261222-5.apk"
+  "version": "1.0.0-20261222-6",
+  "versionCode": 80,
+  "fileName": "GeeDial-20261222-6.apk",
+  "size": 8938590,
+  "sha256": "172c885f50853001b2e7cfd20a4b85a7141389942751e2661d3e7cc47466071d",
+  "note": "修复拨打、接听蓝牙电话时表盘误判为导航接管的问题，保留原车电话提醒和正常导航。请在停车后更新，并完整重启车机使飞屏保护生效。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-6/GeeDial-20261222-6.apk"
 }
