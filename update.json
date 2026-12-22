@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261222-6",
-  "versionCode": 80,
-  "fileName": "GeeDial-20261222-6.apk",
-  "size": 8938590,
-  "sha256": "172c885f50853001b2e7cfd20a4b85a7141389942751e2661d3e7cc47466071d",
-  "note": "修复拨打、接听蓝牙电话时表盘误判为导航接管的问题，保留原车电话提醒和正常导航。请在停车后更新，并完整重启车机使飞屏保护生效。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-6/GeeDial-20261222-6.apk"
+  "version": "1.0.0-20261222-7",
+  "versionCode": 81,
+  "fileName": "GeeDial-20261222-7.apk",
+  "size": 8938577,
+  "sha256": "139d1edb2489b65298d42d73f7e2be084ef0e8a31cf1daf2a45fe5b7665778b9",
+  "note": "1. 修复部分银河 OS 车机切换驾驶模式后表盘不跟随的问题。按模式切换表盘的设置已移到「设置 → 会员中心」，原有选择保留。\n2. 多功能包新增默认开启的「怠速静音」，每款单独保存。松油回到低转时淡出，给油或转速升高后恢复。\n3. 声浪新增宝马风格直六、柴油拖拉机和奶牛模拟音色。直六可单独开关「收油放炮」。原有五种声浪优化松油时的听感。已有多功能包无需重新导入。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-7/GeeDial-20261222-7.apk"
 }
