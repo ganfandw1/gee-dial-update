@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261222-11",
-  "versionCode": 85,
-  "fileName": "GeeDial-20261222-11.apk",
-  "size": 8954984,
-  "sha256": "ae061dacf3e23dcf8d6cef55b0c2c880dab396f8f8d0a21c0877f97ce357a0b6",
-  "note": "修复部分车机行驶中原车空导航帧打断仪表等待卡、导致画面闪烁的问题，兼顾 GEE 独立飞屏和 CarPlay 接管。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261222-11/GeeDial-20261222-11.apk"
+  "version": "1.0.0-20261223-1",
+  "versionCode": 86,
+  "fileName": "GeeDial-20261223-1.apk",
+  "size": 8954972,
+  "sha256": "cd67f23c4e1674df4823724eb64417a524d067ea851629c33b3074124b9f10d2",
+  "note": "修复一些已知bug",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261223-1/GeeDial-20261223-1.apk"
 }
