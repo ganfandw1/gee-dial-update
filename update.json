@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261223-4",
-  "versionCode": 89,
-  "fileName": "GeeDial-20261223-4.apk",
-  "size": 8992025,
-  "sha256": "68c1036f8c8374e9809a6e318e5c48cebaf6fc87a0a270d96ec4b084d250037e",
-  "note": "高德红绿灯悬浮窗免费新增光环、点阵、极简、方牌四种样式，灯色与方向标识上下对应。VIP 用户默认开启红绿灯和在线补全专辑图，保留手动设置。扫码上传和下载页使用应用图标。关于应用卡片内新增免责条款。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261223-4/GeeDial-20261223-4.apk"
+  "version": "1.0.0-20261223-5",
+  "versionCode": 90,
+  "fileName": "GeeDial-20261223-5.apk",
+  "size": 8992029,
+  "sha256": "f3555735e18cd998355ecb959e9e425d3f80059f027d745d0074aa07eed98fc5",
+  "note": "精简会员中心和高德红绿灯说明，调整会员中心布局，统一歌词设置卡片间距。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261223-5/GeeDial-20261223-5.apk"
 }
