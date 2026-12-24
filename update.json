@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261223-6",
-  "versionCode": 91,
-  "fileName": "GeeDial-20261223-6.apk",
-  "size": 8992036,
-  "sha256": "f010e2e7a60ae088c2123c77d46169557bbf33923fb716a8902864b6bb344b19",
-  "note": "1. 优化与 CarPlay 共享飞屏时的稳定性，处理原车导航在同一轮中重复发送的清屏和收屏指令。请同步更新 CarPlay，停车后重启车机。\n2. 优化魔改车机转速读取，表显持续报零时继续检查有效的独立转速数据。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261223-6/GeeDial-20261223-6.apk"
+  "version": "1.0.0-20261224-1",
+  "versionCode": 92,
+  "fileName": "GeeDial-20261224-1.apk",
+  "size": 8992033,
+  "sha256": "44062bad909b98459e159f37b3d197e61532cb87b831a0e7453ce33b8fcdedfc",
+  "note": "修复一些bug",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261224-1/GeeDial-20261224-1.apk"
 }
