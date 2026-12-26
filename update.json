@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261226-8",
-  "versionCode": 100,
-  "fileName": "GeeDial-20261226-8.apk",
-  "size": 9074015,
-  "sha256": "e7692e1bfaf1cf3b8a3d46a8c739c86e48ea76ebbbe322db3f1e3895ce7fe5d0",
-  "note": "修复一些已知问题。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261226-8/GeeDial-20261226-8.apk"
+  "version": "1.0.0-20261226-9",
+  "versionCode": 101,
+  "fileName": "GeeDial-20261226-9.apk",
+  "size": 9074008,
+  "sha256": "a91d5c840d8306c310a7d533d6d93f8165b05296643cae4dabfee3d136e78898",
+  "note": "支持自选表盘的启动自检、专辑封面放大虚化和切歌时的背景渐变。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261226-9/GeeDial-20261226-9.apk"
 }
