@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261226-2",
-  "versionCode": 94,
-  "fileName": "GeeDial-20261226-2.apk",
-  "size": 9008467,
-  "sha256": "c1001102a2c032f6b216a62c30ba0e9572494708b40d9f03c529bf019dedb907",
-  "note": "新增表盘音乐律动支持。使用支持律动的表盘并授权后，优先显示车机提供的真实播放频谱。车机无法提供频谱时，可在音乐播放期间自动模拟律动，也可在组件中选择「仅真实频谱」。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261226-2/GeeDial-20261226-2.apk"
+  "version": "1.0.0-20261226-3",
+  "versionCode": 95,
+  "fileName": "GeeDial-20261226-3.apk",
+  "size": 9024868,
+  "sha256": "eb93ddd02b3e93b31dc4deb3bccba444ed2faa2e902115782f9c8ee30f2d3c14",
+  "note": "修复一些bug",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261226-3/GeeDial-20261226-3.apk"
 }
