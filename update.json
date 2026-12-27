@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261227-1",
-  "versionCode": 102,
-  "fileName": "GeeDial-20261227-1.apk",
-  "size": 9074001,
-  "sha256": "3452c94923aa165ff4a6b6ba242c3f1c1c86f6d4db9b679de25b53efb368a63e",
-  "note": "修复一些bug",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261227-1/GeeDial-20261227-1.apk"
+  "version": "1.0.0-20261227-2",
+  "versionCode": 103,
+  "fileName": "GeeDial-20261227-2.apk",
+  "size": 9090398,
+  "sha256": "643b26ccd116533b05a0e2f145d544958cff784dd78bd99b43544a5dbd57c95a",
+  "note": "自选表盘支持转速联动变色、独立车况卡片和多行同步歌词。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261227-2/GeeDial-20261227-2.apk"
 }
