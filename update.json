@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261228-1",
-  "versionCode": 105,
-  "fileName": "GeeDial-20261228-1.apk",
-  "size": 9090588,
-  "sha256": "d732a0fedef81bdab8d133d6305d3167e3ad5412643781779098b3c32e05a875",
-  "note": "适配魔改车机多功能表盘的油门和制动显示，支持读取有效的四轮脉冲。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261228-1/GeeDial-20261228-1.apk"
+  "version": "1.0.0-20261228-2",
+  "versionCode": 106,
+  "fileName": "GeeDial-20261228-2.apk",
+  "size": 9090589,
+  "sha256": "4baa3f9e9a13cd955ce502325a181106e447ac3945b0e8b37222db4471ca5baa",
+  "note": "修复部分车机重启后会员反复掉激活的问题。\n已激活用户请直接覆盖安装，打开会员中心确认已激活后再重启车机。新版会自动保存本车加密恢复记录，保留原有表盘和设置。\n请勿卸载或清除应用数据。若升级前已丢失原授权密钥且尚无恢复记录，需用新版「本车授权码」补签一次。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261228-2/GeeDial-20261228-2.apk"
 }
