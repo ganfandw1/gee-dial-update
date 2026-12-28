@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261227-3",
-  "versionCode": 104,
-  "fileName": "GeeDial-20261227-3.apk",
-  "size": 9090394,
-  "sha256": "89ebe09ad5ed0a516beffca13f2c84ec53e2442be63493eeadbb38cce4dabe0a",
-  "note": "修复偶发激活失败",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261227-3/GeeDial-20261227-3.apk"
+  "version": "1.0.0-20261228-1",
+  "versionCode": 105,
+  "fileName": "GeeDial-20261228-1.apk",
+  "size": 9090588,
+  "sha256": "d732a0fedef81bdab8d133d6305d3167e3ad5412643781779098b3c32e05a875",
+  "note": "适配魔改车机多功能表盘的油门和制动显示，支持读取有效的四轮脉冲。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261228-1/GeeDial-20261228-1.apk"
 }
