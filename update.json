@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261229-1",
-  "versionCode": 107,
-  "fileName": "GeeDial-20261229-1.apk",
-  "size": 9090586,
-  "sha256": "fcc49a511b73d91744bf60aae6abf17c1ec18c63b9bd7405e463b0d3f9caac01",
-  "note": "1. 保留驾驶模式优先。手动选款时，如当前模式指定了表盘，会提示由哪个模式控制，以及如何改用首页表盘。\n2. 首页状态栏显示当前生效的驾驶模式和表盘名称。\n\n请直接覆盖安装，保留原有设置。已激活用户请打开会员中心确认已激活后再重启车机。请勿卸载或清除应用数据。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261229-1/GeeDial-20261229-1.apk"
+  "version": "1.0.0-20261229-2",
+  "versionCode": 108,
+  "fileName": "GeeDial-20261229-2.apk",
+  "size": 9090596,
+  "sha256": "262e58fcf5237afc940be55bca14bf93364afca42ccbd4d6a9d3a59dd708f4ed",
+  "note": "修复部分车机导航保护初始化中断后，巡航时表盘可能被收回的问题。请停车覆盖安装，等更新提示出现后完整重启车机。保留原有设置和会员状态，无需清除应用数据。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261229-2/GeeDial-20261229-2.apk"
 }
