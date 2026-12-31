@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261231-1",
-  "versionCode": 109,
-  "fileName": "GeeDial-20261231-1.apk",
-  "size": 9106974,
-  "sha256": "2fb5ec5dd4b133af5f1ce10b649edaab37d32f11456e09cb72a85ea0448027c6",
-  "note": "优化表盘指针和进度条的跟随效果，减少转速变化时的跳动。支持调节跟随时间，数字读数保持实时更新。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261231-1/GeeDial-20261231-1.apk"
+  "version": "1.0.0-20261231-2",
+  "versionCode": 110,
+  "fileName": "GeeDial-20261231-2.apk",
+  "size": 9106975,
+  "sha256": "d70915a7d5033e3b49c9e5090752c65c95989ab8058cfcefa5ed9bd2e5d2a77b",
+  "note": "自定义表盘支持设置专辑封面的圆角、边框和边缘渐隐。请导入支持这些选项的新版表盘包。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261231-2/GeeDial-20261231-2.apk"
 }
