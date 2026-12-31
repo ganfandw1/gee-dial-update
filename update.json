@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261231-3",
-  "versionCode": 111,
-  "fileName": "GeeDial-20261231-3.apk",
-  "size": 9106985,
-  "sha256": "23136bf70685ae92b9212990ec3a6576269fc5bddc62e85ffe26fe7539d9587c",
-  "note": "自定义表盘支持调整文字大小。导入支持字号设置的表盘包后，可在组件设置中选择字号并保存。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261231-3/GeeDial-20261231-3.apk"
+  "version": "1.0.0-20261231-4",
+  "versionCode": 112,
+  "fileName": "GeeDial-20261231-4.apk",
+  "size": 9106984,
+  "sha256": "69522ee270c6cca44a8f71f3140f231236f2b7120e2aa74d3ddc570928dfbde1",
+  "note": "修复一些 bug",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261231-4/GeeDial-20261231-4.apk"
 }
