@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261229-2",
-  "versionCode": 108,
-  "fileName": "GeeDial-20261229-2.apk",
-  "size": 9090596,
-  "sha256": "262e58fcf5237afc940be55bca14bf93364afca42ccbd4d6a9d3a59dd708f4ed",
-  "note": "修复部分车机导航保护初始化中断后，巡航时表盘可能被收回的问题。请停车覆盖安装，等更新提示出现后完整重启车机。保留原有设置和会员状态，无需清除应用数据。",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261229-2/GeeDial-20261229-2.apk"
+  "version": "1.0.0-20261231-1",
+  "versionCode": 109,
+  "fileName": "GeeDial-20261231-1.apk",
+  "size": 9106974,
+  "sha256": "2fb5ec5dd4b133af5f1ce10b649edaab37d32f11456e09cb72a85ea0448027c6",
+  "note": "优化表盘指针和进度条的跟随效果，减少转速变化时的跳动。支持调节跟随时间，数字读数保持实时更新。",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261231-1/GeeDial-20261231-1.apk"
 }
