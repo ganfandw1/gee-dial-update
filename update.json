@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.xingruidial",
-  "version": "1.0.0-20261231-6",
-  "versionCode": 114,
-  "fileName": "GeeDial-20261231-6.apk",
-  "size": 9106983,
-  "sha256": "27f23784ae7b68a3be257645b07be2dfa62a9ccebfc10265aed8d6cad4237a1c",
+  "version": "1.0.0-20270102-1",
+  "versionCode": 115,
+  "fileName": "GeeDial-20270102-1.apk",
+  "size": 9106982,
+  "sha256": "c7f26fe44ebf224b155b5556a662eb7cc3ee6d893bee4117e2fadcbf69ee4b87",
   "note": "修复一些bug",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20261231-6/GeeDial-20261231-6.apk"
+  "downloadUrl": "https://gh-proxy.org/https://github.com/ganfandw2/gee-dial-releases/releases/download/v1.0.0-20270102-1/GeeDial-20270102-1.apk"
 }
